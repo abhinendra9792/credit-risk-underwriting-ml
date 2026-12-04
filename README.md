@@ -27,15 +27,13 @@ The **Credit Risk & Loan Default Predictor** is a full-stack Machine Learning we
 
 - **Real-Time ML Inference:** Powered by a tuned **LightGBM Classifier** (`model_pipeline.joblib`) trained on 32,000+ credit records across 11 applicant and loan features.
 - **Animated SVG Risk Gauge:** Dynamically visualizes default probability (0%–100%) across Low, Moderate, and High risk zones.
-- **Underwriting Decision Engine:** Maps raw model probabilities to actionable decisions:
-  - **< 20%:** `Low Risk` → **Auto-Approve**
-  - **20% – 49.99%:** `Moderate Risk` → **Manual Review**
-  - **≥ 50%:** `High Risk` → **Decline / Restructure**
-- **Fintech Light & Dark Modes:** One-click theme switcher with tabular numeric formatting (`tabular-nums`).
-- **Interactive Controls & Presets:** One-click *Low Risk*, *Borderline*, and *High Risk* demo profiles, interactive range sliders, and auto-calculated `Loan Percent of Income`.
-- **Prediction History & PDF Export:** Automatically stores recent evaluations in `localStorage` and supports printable PDF risk summaries.
-
----
+- **Underwriting Decision Engine:** Maps raw probabilities to actionable banking decisions:
+  - **Under 20% (Low Risk):** Auto-Approve
+  - **20% – 49.99% (Moderate Risk):** Manual Review
+  - **50% and above (High Risk):** Decline / Restructure
+- **Fintech Light & Dark Modes:** One-click theme switcher with aligned tabular numbers for currency and percentages.
+- **Interactive Controls & Presets:** One-click *Low Risk*, *Borderline*, and *High Risk* demo profiles, interactive range sliders, and auto-calculated Loan Percent of Income.
+- **Prediction History & PDF Export:** Automatically saves recent evaluations in browser `localStorage` and supports printable PDF risk summaries.
 
 ## 📸 Screenshots
 
