@@ -37,6 +37,12 @@ The **Credit Risk & Loan Default Predictor** is a full-stack Machine Learning we
 
 ---
 
+## 📸 Screenshots
+
+| Light Mode | Dark Mode |
+| :---: | :---: |
+| ![Light Mode](screenshots/light-mode.png) | ![Dark Mode](screenshots/dark-mode.png) |
+
 ## 📂 Project Structure
 
 ```text
