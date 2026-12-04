@@ -37,18 +37,6 @@ The **Credit Risk & Loan Default Predictor** is a full-stack Machine Learning we
 
 ---
 
-## 🔄 End-to-End Workflow
-
-```mermaid
-flowchart LR
-    A[Applicant Form<br/>React + Vite UI] -->|GET /health| B[Flask REST API<br/>Render]
-    A -->|POST /predict<br/>11 JSON Features| B
-    B --> C[Scikit-Learn Pipeline<br/>Median Imputation<br/>StandardScaler + OHE]
-    C --> D[Tuned LightGBM<br/>model_pipeline.joblib]
-    D -->|Probability & Label| E[Underwriting Engine<br/>Gauge + Decision + History]
-    E --> A
----
-
 ## 📂 Project Structure
 
 ```text
