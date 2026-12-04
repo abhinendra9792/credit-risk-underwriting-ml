@@ -51,6 +51,12 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
+.app-shell h1,
+.app-shell h2,
+.app-shell h3 {
+  color: var(--text-primary);
+}
+
 .app-shell {
   max-width: 1200px;
   margin: 0 auto;
@@ -74,6 +80,7 @@ body {
   font-weight: 800;
   letter-spacing: -0.03em;
   line-height: 1.15;
+  color: var(--text-primary);
 }
 
 .subtitle {
@@ -179,6 +186,7 @@ body {
 .card h2 {
   margin: 0 0 14px;
   font-size: 1.05rem;
+  color: var(--text-primary);
 }
 
 .form-section {
