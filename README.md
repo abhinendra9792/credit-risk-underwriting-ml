@@ -1,18 +1,17 @@
 <div align="center">
 
-# 🩺 NexusCare: Intelligent Care Coordination
+# 💳 Credit Risk & Loan Default Predictor
 
-**AI-Powered Healthcare Administrative Workflow & Human-in-the-Loop Review System**
+**End-to-End Machine Learning Underwriting Decision Support System (CSE305)**
 
-[![Live Demo](https://img.shields.io/badge/LIVE%20DEMO-VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://nexus-care-blond.vercel.app)
-[![API](https://img.shields.io/badge/API-RENDER-46E3B7?style=for-the-badge&logo=render&logoColor=black)](https://nexuscare-z3z8.onrender.com/docs)
+[![Live Demo](https://img.shields.io/badge/LIVE%20DEMO-VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://credit-risk-ml.vercel.app)
+[![API](https://img.shields.io/badge/API-RENDER-46E3B7?style=for-the-badge&logo=render&logoColor=black)](https://credit-risk-ml.onrender.com/health)
 [![Frontend](https://img.shields.io/badge/REACT-VITE-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
-[![Backend](https://img.shields.io/badge/FASTAPI-PYTHON-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![Database](https://img.shields.io/badge/POSTGRESQL-NEON-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://neon.tech/)
-[![AI](https://img.shields.io/badge/AI-GOOGLE%20GEMINI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)](https://ai.google.dev/)
+[![Backend](https://img.shields.io/badge/FLASK-PYTHON-000000?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
+[![Model](https://img.shields.io/badge/MODEL-LIGHTGBM-2563EB?style=for-the-badge)](https://lightgbm.readthedocs.io/)
 [![License](https://img.shields.io/badge/LICENSE-MIT-10B981?style=for-the-badge)](LICENSE)
 
-[Live App](https://nexus-care-blond.vercel.app) · [API Docs](https://nexuscare-z3z8.onrender.com/docs) · [Report Bug](https://github.com/abhinendra9792/NexusCare/issues)
+[Live App](https://credit-risk-ml.vercel.app) · [API Health](https://credit-risk-ml.onrender.com/health) · [Report Bug](https://github.com/abhinendra9792/credit-risk-ml/issues)
 
 </div>
 
@@ -20,11 +19,7 @@
 
 ## 📌 Overview
 
-**NexusCare** turns unstructured healthcare **administrative** information (patient notes, voice input, PDFs, and service inquiries) into structured records that a staff member reviews and approves.
-
-> **Disclaimer:** Academic prototype for a Generative AI course. Use fictional data only. NexusCare is **not** a clinical decision system—it does not diagnose, prescribe, triage medical urgency, or book real appointments. Every AI output remains a draft until reviewed and approved by staff.
-
----
+**Credit Risk & Loan Default Predictor** is an end-to-end machine learning underwriting decision support system built on an 11-feature credit risk dataset (`loan_status` target). It pairs a tuned **LightGBM** classification pipeline with a **Flask** REST API backend and a responsive **React + Vite** dashboard featuring real-time inference, SHAP explainability, an interactive risk gauge, underwriting tiers, prediction history, and PDF export.
 
 ## ✨ Key Features
 
