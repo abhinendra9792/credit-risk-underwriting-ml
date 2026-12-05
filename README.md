@@ -2,7 +2,7 @@
 
 # 💳 Credit Risk & Loan Default Predictor
 
-**End-to-End Machine Learning Underwriting Decision Support System (CSE305)**
+**End-to-End Machine Learning Underwriting Decision Support System **
 
 [![Live Demo](https://img.shields.io/badge/LIVE%20DEMO-VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://credit-risk-ml.vercel.app)
 [![API](https://img.shields.io/badge/API-RENDER-46E3B7?style=for-the-badge&logo=render&logoColor=black)](https://credit-risk-ml.onrender.com/health)
